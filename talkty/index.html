@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talkty: İngilizce pratik uygulaması</title>
+  <meta name="description" content="Talkty, Türkçe konuşanlar için bir İngilizce pratik uygulaması. Apple Intelligence ile çalışır; hesap yok, reklam yok, verilerin cihazında.">
+  <meta name="apple-itunes-app" content="app-id=6834358556">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://git-muhammedunal.github.io/talkty/">
+  <meta property="og:title" content="Talkty: İngilizce pratik uygulaması">
+  <meta property="og:description" content="Her gün biraz İngilizce pratik yap. iPhone ve iPad için App Store'da.">
+  <meta property="og:image" content="https://git-muhammedunal.github.io/talkty/assets/logo.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css?v=8">
+  <script src="assets/site.js?v=8" defer></script>
+  <script src="assets/figure.js?v=8" defer></script>
+  <script src="assets/home.js?v=8" defer></script>
+  <script src="assets/slider.js?v=8" defer></script>
+</head>
+<body>
+<!--ana--><a href="/tr/" style="display:block;padding:12px 24px;font:500 15px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:inherit;text-decoration:none">‹ Bütün uygulamalar</a><!--/ana-->
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/logo.png" alt=""><span>Talkty</span></a>
+      <ul>
+        <li><a href="./" aria-current="page">Ana sayfa</a></li>
+        <li><a href="apps.html">Uygulamalar</a></li>
+        <li><a href="guide.html">Kılavuz</a></li>
+        <li><a href="support.html">Destek</a></li>
+        <li><a href="privacy.html">Gizlilik</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="wrap intro">
+      <div>
+        <h1>Her gün biraz İngilizce pratik yap.</h1>
+        <p class="lead">Bildiğin İngilizceyi konuşarak, dinleyerek ve okuyarak pekiştir. Talkty seni dinler, cevap verir, takıldığın yerleri sonra yeniden sorar.</p>
+        <div class="actions"><a class="press get" href="https://apps.apple.com/app/id6834358556"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M7 10l5 5 5-5M4.500 20h15"/></svg>App Store'dan indir</a><a class="press quiet" href="#bugun" aria-describedby="dene-notu">Neler var, gör</a></div>
+        <p class="note" id="dene-notu">Talkty'de neler olduğunu bu sayfada görebilir, kelime kartlarını ve soruları indirmeden deneyebilirsin.</p>
+        <p class="note">Talkty iPhone ve iPad için ücretsiz. Hesap yok, reklam yok.</p>
+      </div>
+      <div class="stage" id="stage">
+        <div class="speech"><p class="en" lang="en">Hi! How was your day?</p><p class="tr">Merhaba! Günün nasıl geçti?</p></div>
+        <button class="poke" type="button" aria-label="Talkty'ye dokun"><canvas data-figure></canvas></button>
+      </div>
+    </section>
+
+    <section class="band" id="bugun">
+      <div class="wrap today">
+        <div class="today-side">
+          <h2>Her gün kısa bir yol</h2>
+          <p>Hedefini sen seçersin, Talkty günün adımlarını hazırlar. Sen yalnız sıradakine dokunursun.</p>
+          <div class="greeting" aria-hidden="true">
+            <canvas data-figure></canvas>
+            <div class="speech"><strong>Bugün 10 dakikalık bir pratik hedefin var.</strong><small>0/10 dk · 4 adım</small><div class="bar"><i></i></div></div>
+          </div>
+        </div>
+        <ol class="road">
+          <li class="" style="--bend:6;--c:var(--vocabulary)"><a class="stop" href="#kelimeler"><span class="stone"><svg class="i kind" aria-hidden="true"><use href="assets/icons.svg#card"/></svg><svg class="i check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span><b>Kelime</b><small>10 yeni kelime öğren</small></span></a></li>
+          <li class="" style="--bend:58;--c:var(--cloze)"><a class="stop" href="#tamamlama"><span class="stone"><svg class="i kind" aria-hidden="true"><use href="assets/icons.svg#gap"/></svg><svg class="i check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span><b>Tamamlama</b><small>6 doğru cevap ver</small></span></a></li>
+          <li class="" style="--bend:34;--c:var(--reading)"><a class="stop" href="#okuma"><span class="stone"><svg class="i kind" aria-hidden="true"><use href="assets/icons.svg#book"/></svg><svg class="i check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span><b>Okuma</b><small>5 cümleyi sesli oku</small></span></a></li>
+          <li class="" style="--bend:72;--c:var(--speaking)"><a class="stop" href="#konusma"><span class="stone"><svg class="i kind" aria-hidden="true"><use href="assets/icons.svg#talk"/></svg><svg class="i check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><span><b>Konuşma</b><small>Talkty ile 4 cümle konuş</small></span></a></li>
+          <li class="trophy" style="--bend:26;--c:var(--goal)"><a class="stop" href="#geri-gelir"><span class="stone"><svg class="i kind" aria-hidden="true"><use href="assets/icons.svg#cup"/></svg></span><span><b>Günlük hedef</b><small>Bugünlük bu kadar</small></span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band wrap" id="modlar">
+      <div class="head" data-rise>
+        <h2>Dört mod, hepsi ücretsiz</h2>
+        <p>Günlük kota yok. Aşağıda her modun küçük bir örneği var. Kelimeler ve Tamamlama'da düğmelere dokun, Konuşma ve Okuma'yı izle.</p>
+      </div>
+      <article class="mode" id="konusma" style="--accent:var(--speaking);--fill:#0066cc">
+        <div class="text" data-rise>
+          <p class="kind-name"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#talk"/></svg>Konuşma</p>
+          <h3>Bir karakterle sesli konuş</h3>
+          <p>Talkty seni dinler ve doğal bir sesle cevap verir. Sen susunca sıra ona geçer, yazmak yok.</p>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Takıldığında bir ipucu görürsün.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Çeviri ve gramer önerisi bir dokunuş uzağında.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Her İngilizce kelimeye dokun, sesli okunsun.</span></li>
+          </ul>
+        </div>
+        <div class="demo" data-demo="konusma" data-rise>
+          <div class="chat-top"><canvas data-figure data-light="#a9cbf5" data-dark="#a9cbf5" aria-hidden="true"></canvas><span class="state">Seninle konuşuyor</span></div>
+          <div class="sheet"><div class="chat" aria-label="Örnek konuşma">
+            <div class="line"><b>Talkty</b><p lang="en">Hi! How was your weekend?</p><p class="tr">Merhaba! Hafta sonun nasıldı?</p></div>
+            <div class="line me"><b>Sen</b><p lang="en">It was great. I go to the beach.</p><p class="tr">Harikaydı. Sahile gittim.</p></div>
+            <div class="fix"><strong lang="en">I went to the beach.</strong><br>Geçmişi anlatırken go yerine went denir.</div>
+            <div class="line"><b>Talkty</b><p lang="en">That sounds lovely! Was the water warm?</p><p class="tr">Kulağa çok hoş geliyor! Su ılık mıydı?</p></div>
+          </div></div>
+          <div class="row"><button class="press deep" type="button" data-act="translate" aria-pressed="false">Çeviriyi göster</button><button class="press on-fill" type="button" data-act="replay"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#again"/></svg>Baştan izle</button></div>
+        </div>
+      </article>
+      <article class="mode" id="kelimeler" style="--accent:var(--vocabulary);--fill:#2a55c4">
+        <div class="text" data-rise>
+          <p class="kind-name"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#card"/></svg>Kelimeler</p>
+          <h3>Önce hatırla, sonra bak</h3>
+          <p>Kelimeler seviyene ve seçtiğin konulara göre gelir. Anlamını görmeden önce hatırlamaya çalışırsın.</p>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Her kelimenin örnek cümlesi ve Türkçesi var.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Biliyorum dediğin kelimenin yerine yenisi gelir.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Tekrar et dediğin kelime yeniden karşına çıkar.</span></li>
+          </ul>
+        </div>
+        <div class="demo" data-demo="kelimeler" data-rise>
+          <div class="deck" aria-live="polite"><div class="sheet word"><p class="meta-line">A2 · Günlük hayat · Sıfat</p><h4 lang="en">crowded</h4><p class="meaning">kalabalık</p><p class="example" lang="en">The bus was crowded this morning.</p><p>Bu sabah otobüs kalabalıktı.</p></div></div>
+          <div class="row"><button class="press deep" type="button" data-act="again">Tekrar et</button><button class="press on-fill" type="button" data-act="know">Biliyorum</button></div>
+        </div>
+      </article>
+      <article class="mode" id="tamamlama" style="--accent:var(--cloze);--fill:#5856d6">
+        <div class="text" data-rise>
+          <p class="kind-name"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#gap"/></svg>Tamamlama</p>
+          <h3>Boşluğa hangisi uyar?</h3>
+          <p>Cümleyi okur, boşluğa uyan kelimeyi seçersin. Cevabın neden doğru ya da yanlış olduğu hemen altında yazar.</p>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Açıklamalar Türkçe ve kısa.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Yanlış yaptığın soru sonra yeniden sorulur.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Bu örnekte sen de bir şık seçebilirsin.</span></li>
+          </ul>
+        </div>
+        <div class="demo" data-demo="tamamlama" data-rise>
+          <div class="sheet"><div class="quiz" aria-live="polite"><p class="meta-line">A2 · Dil bilgisi</p><p class="question" lang="en">I have lived here <span class="gap">since</span> 2019.</p><p class="why"><strong>since</strong>Başlangıç noktası söylenince since kullanılır.</p></div></div>
+        </div>
+      </article>
+      <article class="mode" id="okuma" style="--accent:var(--reading);--fill:#8c5a32">
+        <div class="text" data-rise>
+          <p class="kind-name"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Okuma</p>
+          <h3>Sesli oku, telaffuzunu gör</h3>
+          <p>Cümleyi önce dinler, sonra kendin okursun. Talkty hangi kelimeyi iyi söylediğini, hangisinde takıldığını gösterir.</p>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Sonuç kelime kelime gelir.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>%80 ve üstü iyi bir puandır.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>Sesin kaydedilmez.</span></li>
+          </ul>
+        </div>
+        <div class="demo" data-demo="okuma" data-rise>
+          <div class="sheet"><p class="meta-line">B1 · Günlük hayat</p><p class="read" lang="en">The small café on the corner opens early, so I stop there every morning before work.</p>
+            <div class="score"><div class="ring"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15.915" style="stroke-width:4"/><circle class="value" cx="20" cy="20" r="15.915" style="stroke-width:4"/></svg><span class="num">%0</span></div><p class="verdict">Bir okumanın nasıl değerlendirildiğini izle.</p></div></div>
+          <div class="row"><button class="press deep" type="button" data-act="listen"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#sound"/></svg>Dinle</button><button class="press on-fill" type="button" data-act="read"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#play"/></svg>Örneği izle</button></div>
+        </div>
+      </article>
+
+      <div class="returns" id="geri-gelir" data-rise>
+        <div><h3>Takıldığın soru geri gelir</h3><p>Yanlış yaptığın Tamamlama sorusu 10 dakika, 1 gün ve 3 gün sonra yeniden sorulur. Zorlandığın kelimeler de tekrar kartı olur.</p></div>
+        <ol class="steps">
+          <li style="--s:0;--lit:var(--bad)"><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#cross"/></svg></i>Yanlış</li>
+          <li style="--s:1;--lit:var(--review)"><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#again"/></svg></i>10 dakika</li>
+          <li style="--s:2;--lit:var(--review)"><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#again"/></svg></i>1 gün</li>
+          <li style="--s:3;--lit:var(--good)"><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></i>3 gün</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band slider" aria-roledescription="kaydırıcı" aria-label="Uygulamadan ekranlar">
+      <div class="wrap"><h2>Uygulamadan ekranlar</h2></div>
+      <div class="slider-track" tabindex="0">
+        <figure class="slide" role="group" aria-roledescription="slayt" aria-label="1 / 5"><img src="assets/screens/01-konusma.jpg" alt="Konuşma ekranı: Konuşarak pratik yap" loading="lazy" width="599" height="1304"></figure>
+        <figure class="slide" role="group" aria-roledescription="slayt" aria-label="2 / 5"><img src="assets/screens/02-bugun.jpg" alt="Bugün ekranı: Her gün kısa bir pratik" loading="lazy" width="599" height="1304"></figure>
+        <figure class="slide" role="group" aria-roledescription="slayt" aria-label="3 / 5"><img src="assets/screens/03-kelime.jpg" alt="Kelime pratiği: Her seferinde yeni kelimeler" loading="lazy" width="599" height="1304"></figure>
+        <figure class="slide" role="group" aria-roledescription="slayt" aria-label="4 / 5"><img src="assets/screens/04-okuma.jpg" alt="Okuma pratiği: Sesli oku, anında geri bildirim al" loading="lazy" width="599" height="1304"></figure>
+        <figure class="slide" role="group" aria-roledescription="slayt" aria-label="5 / 5"><img src="assets/screens/05-tamamlama.jpg" alt="Tamamlama pratiği: Takıldığın soru geri gelir" loading="lazy" width="599" height="1304"></figure>
+      </div>
+      <div class="slider-controls">
+        <button class="press quiet prev" type="button" aria-label="Önceki ekran"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#left"/></svg></button>
+        <div class="slider-dots" role="tablist" aria-label="Ekran seç"></div>
+        <button class="press quiet next" type="button" aria-label="Sonraki ekran"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></button>
+      </div>
+    </section>
+
+    <section class="band wrap" id="pro">
+      <div class="head" data-rise>
+        <h2>Daha fazlasını istersen</h2>
+        <p>Dört mod hep ücretsiz kalır. Talkty Pro bunları ekler.</p>
+      </div>
+      <div class="more">
+        <article class="extra" data-rise style="--fill:#0066cc;--n:0"><div class="scene" aria-hidden="true"><span class="task" style="--s:0"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Masa iste</span><span class="task" style="--s:1"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Siparişini ver</span><span class="task" style="--s:2"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Hesabı iste</span></div><h3>Senaryolar</h3><p>Kafede, otelde, iş görüşmesinde görevleri konuşarak tamamla. Bir senaryo ücretsiz.</p></article>
+        <article class="extra" data-rise style="--fill:#0066cc;--n:1"><div class="scene" aria-hidden="true"><span class="ask">Hesabı alabilir miyiz?</span><span class="answer" lang="en">Could we get the bill, please?</span></div><h3>Nasıl Söylerim?</h3><p>Türkçe sor, İngilizcesini öğren. Ücretsizde günde 5 soru sorabilirsin.</p></article>
+        <article class="extra" data-rise style="--fill:#8e2c48;--n:2"><div class="scene" aria-hidden="true"><div class="book"><span></span><span></span><span class="leaf"></span></div></div><h3>Hikayeler</h3><p>Sayfa sayfa İngilizce hikayeler. Talkty okusun ya da sen sesli oku. İlk hikaye ücretsiz.</p></article>
+        <article class="extra" data-rise style="--fill:#4f5560;--n:0"><div class="scene" aria-hidden="true"><svg class="clock" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="run" cx="50" cy="50" r="44" pathLength="100"/><path d="M50 26v26l16 10"/></svg></div><h3>Sınav</h3><p>Her pazar, geçen hafta çalıştıklarından süreli bir sınav açılır.</p></article>
+        <article class="extra" data-rise style="--fill:#007a7a;--n:1"><div class="scene" aria-hidden="true"><span class="levels"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><h3>Dinle, sonra çalış</h3><p>Derste ya da film izlerken konuşmaları yazıya dök, sonra cümleleri çalış.</p></article>
+        <article class="extra" data-rise style="--fill:#3d6a8f;--n:2"><div class="scene" aria-hidden="true"><div class="columns"><i style="--h:42;--s:0"></i><i style="--h:65;--s:1"></i><i style="--h:30;--s:2"></i><i style="--h:78;--s:3"></i><i style="--h:55;--s:4"></i><i style="--h:92;--s:5"></i><i style="--h:70;--s:6"></i></div></div><h3>Haftalık özet</h3><p>Hangi gün ne kadar çalıştığını ve nerede ilerlediğini gör.</p></article>
+      </div>
+      <p class="price">Pro'da ayrıca Defterim'in tüm hazır kategorileri, tüm karakter sesleri ve Private Cloud Compute ile daha akıllı yanıtlar var. Aylık, yıllık (1 hafta ücretsiz deneme) ya da ömür boyu alabilirsin.</p>
+    </section>
+
+    <section class="band wrap" id="verilerin">
+      <div class="head" data-rise>
+        <h2>Verilerin sende kalır</h2>
+        <p>Talkty'nin sunucusu yok. Geliştiriciye hiçbir şey gönderilmez.</p>
+      </div>
+      <div class="facts">
+        <div class="fact" data-rise><svg class="i" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><h3>Cihazında saklanır</h3><p>İlerlemen, konuşmaların ve tekrar listen yalnız iPhone'unda ya da iPad'inde durur. Hesap açman gerekmez.</p></div>
+        <div class="fact" data-rise style="--n:1"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#nomic"/></svg><h3>Sesin kaydedilmez</h3><p>Konuşman cihazında yazıya çevrilir. Ses kaydı tutulmaz.</p></div>
+        <div class="fact" data-rise style="--n:2"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#lock"/></svg><h3>Yapay zekayı sen seçersin</h3><p>Talkty, Apple Intelligence ile çalışır. İstersen kendi Gemini anahtarını bağlarsın, o zaman istekler Google'a gider. Bu seçenek kapalı gelir.</p></div>
+      </div>
+      <p class="price">iOS 26 veya üzeri bir iPhone ya da iPadOS 26 veya üzeri bir iPad gerekir. Apple Intelligence için iOS 27 ya da iPadOS 27 ve destekleyen bir cihaz gerekir. Diğer cihazlarda hazır içerikle çalışırsın. Konuşma ve yeni içerik için kendi Gemini anahtarını bağlarsın, bu da internet gerektirir.</p>
+    </section>
+
+    <section class="band wrap" id="uygulamalar">
+      <div class="head" data-rise>
+        <h2>Tek konuya odaklanmak ister misin?</h2>
+        <p>Talkty'de her şey bir arada. <a href="apps.html">Kardeş uygulamaların</a> her biri tek bir konuya odaklanır.</p>
+      </div>
+      <div class="family">
+        <a class="press tile-link" href="kulis.html"><img src="assets/apps/kulis.png" alt="" width="68" height="68" loading="lazy"><strong>Kulis</strong>Günlük konuşmaların provasını yap.<small>Yakında</small></a>
+        <a class="press tile-link" href="kelimeler.html"><img src="assets/apps/kelimeler.png" alt="" width="68" height="68" loading="lazy"><strong>Kelimeler</strong>Hangi kelime hangisiyle kullanılır, oynayarak öğren.<small>Yakında</small></a>
+        <a class="press tile-link" href="cumleler.html"><img src="assets/apps/cumleler.png" alt="" width="68" height="68" loading="lazy"><strong>Cümleler</strong>Kısa bir cümleyi adım adım büyüt.<small>Yakında</small></a>
+        <a class="press tile-link" href="sinavlar.html"><img src="assets/apps/sinavlar.png" alt="" width="68" height="68" loading="lazy"><strong>Sınavlar</strong>Sınav sorularını kanıtıyla çöz.<small>Yakında</small></a>
+        <a class="press tile-link" href="uniteler.html"><img src="assets/apps/uniteler.png" alt="" width="68" height="68" loading="lazy"><strong>Üniteler</strong>Sıfırdan başla, ünite ünite ilerle.<small>Yakında</small></a>
+      </div>
+    </section>
+
+    <section class="finale" data-wave style="--fill:#0066cc">
+      <button class="poke" type="button" aria-label="Talkty'ye dokun"><canvas data-figure data-light="#a9cbf5" data-dark="#a9cbf5"></canvas></button>
+      <h2>Bugün bir cümleyle başla.</h2>
+      <a class="press get on-fill" href="https://apps.apple.com/app/id6834358556"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M7 10l5 5 5-5M4.500 20h15"/></svg>App Store'dan indir</a>
+      <p>Merak ettiğin bir şey varsa <a href="guide.html" style="color:#fff;text-decoration:underline">kılavuza</a> bak.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 <a href="/tr/">Muhammed Ünal</a></span>
+      <span><a href="mailto:muhammedunal.dev@gmail.com">muhammedunal.dev@gmail.com</a> · <a href="guide.html">Kılavuz</a> · <a href="support.html">Destek</a> · <a href="privacy.html">Gizlilik</a></span>
+    </div>
+  </footer>
+</body>
+</html>

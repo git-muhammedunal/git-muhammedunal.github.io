@@ -1,0 +1,50 @@
+:root { color-scheme: light dark;
+  --board: #2F4A40; --on-board: #FFFDF7; --paper: #F6F2E8; --sheet: #FFFDF7; --pencil: #2B2B28; --soft: #5E5C54; --emphasis: #80600F; --line: #DDD6C5;
+  --slate: #2F4A40; --chalk: #FFFDF7; --chalk-soft: #C9D6CF; --mustard: #D9B04A; }
+@media (prefers-color-scheme: dark) { :root {
+  --board: #8FB3A3; --on-board: #171A18; --paper: #171A18; --sheet: #212522; --pencil: #ECE8DC; --soft: #B5B1A5; --emphasis: #D9B04A; --line: #363C37; --slate: #263B33; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--pencil); font: 17px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+a { color: var(--board); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--board); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; padding: 10px 16px; background: var(--sheet); }
+.soft { color: var(--soft); }
+.nav { border-bottom: 1px solid var(--line); }
+.nav .wrap, .nav ul { display: flex; align-items: center; gap: 8px 22px; }
+.nav .wrap { justify-content: space-between; flex-wrap: wrap; min-height: 64px; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--pencil); text-decoration: none; }
+.nav a:hover, .nav a[aria-current] { color: var(--board); text-decoration: underline; }
+.brand { gap: 10px; font-weight: 700; font-size: 20px; } .brand img { border-radius: 8px; }
+.hero { display: grid; gap: 40px 56px; align-items: center; padding-top: 56px; padding-bottom: 64px; }
+.hero h1 { font-size: clamp(36px, 5.4vw, 56px); letter-spacing: -.02em; }
+.hero .lead { margin-top: 20px; font-size: 20px; color: var(--soft); }
+.store { display: inline-block; margin-top: 26px; border-radius: 9px; } .store img { display: block; width: auto; height: 54px; } .store + p { margin-top: 10px; }
+.slate { padding: 28px; border-radius: 18px; background: var(--slate); color: var(--chalk); }
+.slate .soft { color: var(--chalk-soft); font-size: 15px; }
+.slate blockquote { margin: 14px 0; padding: 14px 20px; border: 3px solid var(--mustard); border-radius: 28px; font-size: 21px; font-weight: 600; line-height: 1.35; }
+.slate ul { margin-top: 20px; padding-top: 8px; border-top: 1px solid rgb(255 253 247 / .22); }
+.slate li { display: flex; gap: 16px; padding: 10px 0; }
+.slate li > b { flex: 0 0 88px; }
+.slate small { display: block; font-size: 15px; color: var(--chalk-soft); } .slate small.said { color: var(--mustard); }
+section.band { padding: 52px 0; border-top: 1px solid var(--line); }
+.band h2 { font-size: clamp(26px, 3.4vw, 34px); }
+.band .sub { margin-top: 10px; max-width: 40em; color: var(--soft); }
+.grid { display: grid; gap: 28px 48px; margin-top: 30px; }
+.grid h3 { font-size: 19px; } .grid p { margin-top: 6px; color: var(--soft); }
+.grid li { padding: 4px 0 4px 18px; text-indent: -18px; } .grid li::before { content: "•"; display: inline-block; width: 18px; text-indent: 0; color: var(--board); }
+@media (min-width: 760px) { .hero, .grid { grid-template-columns: 1fr 1fr; } }
+.text { max-width: 760px; padding-top: 44px; padding-bottom: 72px; }
+.text h1 { font-size: clamp(30px, 5vw, 40px); }
+.text h2 { margin: 34px 0 8px; font-size: 21px; }
+.text p, .text ul { margin-bottom: 12px; }
+.text .meta { margin-top: 10px; color: var(--soft); overflow-wrap: anywhere; }
+.text ul { padding-left: 22px; list-style: disc; } .text li { margin: 5px 0; }
+.mail { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+.faq dt { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); font-weight: 600; } .faq dd { margin-top: 4px; color: var(--soft); }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding-top: 22px; padding-bottom: 28px; } footer a { color: inherit; }
