@@ -1,0 +1,31 @@
+:root{--un:#F6ECD6;--kagit:#FBF6EA;--hamur:#EAD9B4;--kenar:#C9A877;--kakao:#2A2320;--soluk:#6B5D50;--pekmez:#A8332C;--pekmez-yazi:#F6ECD6}
+@media (prefers-color-scheme:dark){:root{--un:#2A2018;--kagit:#3A2D22;--hamur:#3A2D22;--kenar:#5C4630;--kakao:#F6ECD6;--soluk:#C9B690;--pekmez:#E3AE55;--pekmez-yazi:#2A2320}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--un);color:var(--kakao);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,.ad{font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,44px);margin:0 0 12px}
+h2{font-size:23px;margin:0 0 8px}
+p{margin:0 0 14px}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--pekmez);outline-offset:3px;border-radius:4px}
+.dar{max-width:960px;margin:0 auto;padding:0 20px}
+header .dar{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding-top:14px;padding-bottom:14px}
+header a{text-decoration:none;padding:10px 0}
+header a:hover,header a[aria-current]{text-decoration:underline}
+.ad{font-weight:700;font-size:19px;margin-right:auto}
+.giris{display:flex;gap:36px;align-items:center;padding-top:48px;padding-bottom:56px}
+.giris img{width:180px;height:180px;border-radius:40px;flex:none}
+.giris p{font-size:19px;max-width:34em}
+.yakinda{display:inline-block;background:var(--pekmez);color:var(--pekmez-yazi);border-radius:18px;padding:12px 22px;font-weight:600}
+.serit{display:flex;gap:24px;overflow-x:auto;padding:8px 20px 28px;scroll-snap-type:x proximity}
+.serit img{width:250px;height:auto;border-radius:22px;flex:none;scroll-snap-align:center}
+@media(min-width:1400px){.serit{justify-content:center}}
+.adimlar{background:var(--hamur);border-block:2px solid var(--kenar);padding:40px 0;margin:28px 0 44px}
+.adimlar ol{margin:12px 0 0;padding-left:1.3em}
+.adimlar li{margin-bottom:10px;max-width:40em}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-bottom:44px}
+.yazi{max-width:680px;padding-top:36px;padding-bottom:48px}
+.yazi h2{margin-top:30px}
+.soluk{color:var(--soluk)}
+footer{border-top:2px solid var(--kenar);padding:22px 0 40px;color:var(--soluk);font-size:15px}
+@media(max-width:640px){.giris{flex-direction:column;align-items:flex-start;gap:22px;padding-top:24px}.giris img{width:120px;height:120px;border-radius:27px}.iki{grid-template-columns:1fr}.serit img{width:210px}}
