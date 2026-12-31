@@ -16,7 +16,8 @@ header a:hover,header a[aria-current]{text-decoration:underline}
 .giris{display:flex;gap:36px;align-items:center;padding-top:48px;padding-bottom:56px}
 .giris img{width:180px;height:180px;border-radius:40px;flex:none}
 .giris p{font-size:19px;max-width:34em}
-.yakinda{display:inline-block;background:var(--pekmez);color:var(--pekmez-yazi);border-radius:18px;padding:12px 22px;font-weight:600}
+.indir{display:inline-block;background:var(--pekmez);color:var(--pekmez-yazi);border-radius:18px;padding:12px 22px;font-weight:600;text-decoration:none}
+.indir:hover{text-decoration:underline}
 .adimlar{background:var(--hamur);border-block:2px solid var(--kenar);padding:40px 0;margin:28px 0 44px}
 .adimlar ol{margin:12px 0 0;padding-left:1.3em}
 .adimlar li{margin-bottom:10px;max-width:40em}
