@@ -19,8 +19,18 @@ header{background:var(--bas);color:var(--basy)}
 header .dar{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-top:6px;padding-bottom:6px}
 header a{text-decoration:none;padding:11px 0;font-weight:600;font-size:16px}
 header a:hover,header a[aria-current]{text-decoration:underline}
-header .ad{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:20px;font-weight:700}
+header .ad{display:flex;align-items:center;gap:10px;margin-inline-end:auto;font-size:20px;font-weight:700}
 header .ad:hover{text-decoration:none}
+/* Üstteki dil menüsü: betiksiz, details ile açılır */
+header{position:relative;z-index:10}
+.dilsec{position:relative;font-size:16px;font-weight:600}
+.dilsec summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:14px;cursor:pointer;list-style:none}
+.dilsec summary::-webkit-details-marker{display:none}
+.dilsec summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.dilsec[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.dilsec div{position:absolute;inset-inline-end:0;top:calc(100% + 8px);display:grid;grid-template-columns:repeat(2,max-content);gap:0 28px;padding:10px 20px;background:var(--kagit);color:var(--yazi);border-radius:18px;box-shadow:0 12px 32px #0004}
+header .dilsec a{color:inherit;white-space:nowrap}
+@media(max-width:640px){header .dar>a:not(.ad){order:2}header .ad{flex:1;min-width:0}header .dar::before{content:"";order:1;flex-basis:100%}}
 .ad img{border-radius:9px}
 
 .sahne{position:relative;background:var(--z);color:var(--y);overflow:hidden;height:min(880px,calc(100svh - 110px));min-height:690px}
@@ -122,3 +132,4 @@ html:is(:lang(ja),:lang(zh)) h1,html:is(:lang(ja),:lang(zh)) h2{word-break:auto-
 html:lang(ko) body{word-break:keep-all}
 .yastik{padding:0 34px}
 [dir=rtl] .sahne .dekor{transform:scaleX(-1)}
+@media(max-width:640px){html:lang(ru) .alcak h1{font-size:7.6vw}}
